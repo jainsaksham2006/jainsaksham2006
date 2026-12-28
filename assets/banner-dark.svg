@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Saksham Jain. The researcher who actually ships. AI engineer, researcher and robotics builder.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.up,.fore{transform-box:view-box}
+.up{transform-origin:770px 292px;animation:u 7s ease-in-out infinite}
+.fore{transform-origin:770px 172px;animation:f 7s ease-in-out infinite}
+@keyframes u{0%,12%,100%{transform:rotate(14deg)}50%,62%{transform:rotate(-12deg)}}
+@keyframes f{0%,12%,100%{transform:rotate(74deg)}50%,62%{transform:rotate(112deg)}}
+@media (prefers-reduced-motion:reduce){.up,.fore{animation:none}.up{transform:rotate(14deg)}.fore{transform:rotate(74deg)}}
+</style>
+<rect width="1200" height="360" rx="18" fill="#1C1917"/>
+<text x="64" y="92" font-size="24" font-weight="600" fill="#B0A69B">Saksham Jain</text>
+<text x="60" y="172" font-size="64" font-weight="800" letter-spacing="-2" fill="#F6F1EA">The researcher</text>
+<text x="60" y="242" font-size="64" font-weight="800" letter-spacing="-2" fill="#F6F1EA">who <tspan fill="#E0531F">actually ships.</tspan></text>
+<text x="64" y="298" font-size="23" fill="#B0A69B">AI engineer, researcher, robotics builder</text>
+<path d="M690 318H1140" stroke="#4A433D" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(930 102)"><path d="M-14 -34V214M212 -34V214" stroke="#F6F1EA" stroke-width="4" stroke-linecap="round"/><path d="M-14 62H212" stroke="#F6F1EA" stroke-width="4" stroke-linecap="round"/><rect x="0" y="20" width="38" height="40" rx="5" fill="#4A433D"/><rect x="52" y="32" width="38" height="28" rx="5" fill="#4A433D"/><rect x="104" y="22" width="38" height="38" rx="5" fill="none" stroke="#E0531F" stroke-width="2" stroke-dasharray="5 5"/><rect x="156" y="26" width="38" height="34" rx="5" fill="#4A433D"/><path d="M-14 154H212" stroke="#F6F1EA" stroke-width="4" stroke-linecap="round"/><rect x="0" y="122" width="38" height="30" rx="5" fill="#4A433D"/><rect x="52" y="110" width="38" height="42" rx="5" fill="#4A433D"/><rect x="104" y="118" width="38" height="34" rx="5" fill="#4A433D"/><rect x="156" y="126" width="38" height="26" rx="5" fill="#4A433D"/></g>
+<rect x="728" y="292" width="84" height="26" rx="7" fill="#F6F1EA"/>
+<g class="up"><path d="M770 292V172" stroke="#7A7067" stroke-width="22" stroke-linecap="round"/>
+<g class="fore"><path d="M770 172V84" stroke="#7A7067" stroke-width="16" stroke-linecap="round"/>
+<path d="M746 58V76H794V58" fill="none" stroke="#F6F1EA" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="752" y="32" width="36" height="36" rx="5" fill="#E0531F"/></g>
+<circle cx="770" cy="172" r="13" fill="#F6F1EA"/></g>
+<circle cx="770" cy="292" r="15" fill="#F6F1EA"/>
+</svg>
