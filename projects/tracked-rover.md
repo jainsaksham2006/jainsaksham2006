@@ -1,8 +1,16 @@
-<img src="../assets/rover.svg" alt="Tracked rover" width="420">
+<img src="../assets/rover.svg" alt="Tracked rover" width="480">
 
 # Tracked rover
 
-A tracked robot that finds its own way around obstacles. I led the build from chassis to code, September to November 2025.
+**A robot on tracks that senses what is around it and finds its own way past obstacles.**
+
+| Type | When | My role | Built with |
+|---|---|---|---|
+| Hardware and software | September to November 2025 | Led the build | Raspberry Pi, Python, computer vision |
+
+## The problem
+
+No single sensor sees everything. A camera gives detail but struggles in poor light, and distance sensors can't tell you what an object is. A robot that has to move safely needs to combine them, and decide quickly.
 
 ## How it works
 
@@ -16,14 +24,22 @@ flowchart LR
   G[Remote control] --> E
 ```
 
+| Sensor | What it adds |
+|---|---|
+| **Ultrasonic** | How far away something is |
+| **Infrared** | What is right next to the robot |
+| **Camera** | What the scene looks like |
+
 ## What it does
 
-- Drives on its own and avoids obstacles in real time.
-- Combines three kinds of sensor.
-- Can also be driven remotely.
+- **Drives itself**, with no one steering.
+- **Avoids obstacles in real time** as it moves.
+- **Can be driven by remote** when a person wants control.
 
-I also mentored teammates in computer vision and autonomy.
+## My part
 
-**Built with:** Raspberry Pi, Python, computer vision, sensor fusion
+I led the build end to end: the chassis, the three kinds of sensor, and the Python code that controls it. I also mentored teammates in computer vision and autonomy.
 
-[Back to my profile](https://github.com/jainsaksham2006)
+---
+
+Next project: [Mosaic](mosaic.md) · [Back to my profile](https://github.com/jainsaksham2006)

@@ -11,10 +11,10 @@ I'm an AI engineer from Jaipur, based in Sydney, who likes building things that 
 
 ## What I'm building
 
-Click a card to see how it works.
+Click a card for the full story. ThinkPost is live at [thinkpost.ai](https://thinkpost.ai).
 
 <p>
-  <a href="https://thinkpost.ai"><img src="assets/thinkpost.svg" width="49%" alt="ThinkPost: turns rough ideas, videos and voice memos into LinkedIn posts"></a>
+  <a href="https://github.com/jainsaksham2006/jainsaksham2006/blob/main/projects/thinkpost.md"><img src="assets/thinkpost.svg" width="49%" alt="ThinkPost: turns rough ideas, videos and voice memos into LinkedIn posts"></a>
   <a href="https://github.com/jainsaksham2006/jainsaksham2006/blob/main/projects/warehouse-robot.md"><img src="assets/warehouse.svg" width="49%" alt="Warehouse robot: finds what you ask for on a cluttered shelf and brings it"></a>
   <a href="https://github.com/jainsaksham2006/jainsaksham2006/blob/main/projects/strategy-picker.md"><img src="assets/meta.svg" width="49%" alt="Strategy picker: predicts which prompting method will work best on a new task"></a>
   <a href="https://github.com/jainsaksham2006/jainsaksham2006/blob/main/projects/tracked-rover.md"><img src="assets/rover.svg" width="49%" alt="Tracked rover: drives itself and avoids obstacles using cameras and sensors"></a>
